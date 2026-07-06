@@ -1,0 +1,940 @@
+{
+  "Bookingo": {
+    "slug": "bookingo",
+    "domain": "bookingo.ai",
+    "file": "bookingo.jpg",
+    "source": "https://bookingo.ai/favicon.png?v=2",
+    "status": "fetched",
+    "notes": "Updated from the provided Bookingo.ai link; source URL advertises png but serves JPEG favicon data."
+  },
+  "Chatbase": {
+    "slug": "chatbase",
+    "domain": "chatbase.co",
+    "file": "chatbase.png",
+    "source": "https://www.google.com/s2/favicons?domain=chatbase.co&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Dynamics 365": {
+    "slug": "dynamics-365",
+    "domain": "microsoft.com",
+    "file": "dynamics-365.png",
+    "source": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses Microsoft logo as parent brand for Dynamics 365."
+  },
+  "Formstack / Intellistack": {
+    "slug": "formstack-intellistack",
+    "domain": "formstack.com",
+    "file": "formstack-intellistack.png",
+    "source": "https://www.google.com/s2/favicons?domain=formstack.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses Formstack logo; Intellistack appears to be Formstack branding/product naming."
+  },
+  "Freshworks": {
+    "slug": "freshworks",
+    "domain": "freshworks.com",
+    "file": "freshworks.png",
+    "source": "https://www.google.com/s2/favicons?domain=freshworks.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Illumine": {
+    "slug": "illumine",
+    "domain": "illumine.app",
+    "file": "illumine.png",
+    "source": "https://www.google.com/s2/favicons?domain=illumine.app&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "School-management vendor identity may vary by region; using Illumine app domain."
+  },
+  "Transparent Classroom": {
+    "slug": "transparent-classroom",
+    "domain": "transparentclassroom.com",
+    "file": "transparent-classroom.png",
+    "source": "https://www.google.com/s2/favicons?domain=transparentclassroom.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Zapier Account A": {
+    "slug": "zapier-account-a",
+    "domain": "zapier.com",
+    "file": "zapier-account-a.png",
+    "source": "https://www.google.com/s2/favicons?domain=zapier.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Same vendor appears in more than one source row; separate slug preserved for row-level identity."
+  },
+  "Expensify": {
+    "slug": "expensify",
+    "domain": "expensify.com",
+    "file": "expensify.png",
+    "source": "https://www.google.com/s2/favicons?domain=expensify.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Joiin": {
+    "slug": "joiin",
+    "domain": "joiin.co",
+    "file": "joiin.jpg",
+    "source": "https://www.google.com/s2/favicons?domain=joiin.co&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "MRI Software": {
+    "slug": "mri-software",
+    "domain": "mrisoftware.com",
+    "file": "mri-software.png",
+    "source": "https://www.google.com/s2/favicons?domain=mrisoftware.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Sage Intacct": {
+    "slug": "sage-intacct",
+    "domain": "sage.com",
+    "file": "sage-intacct.png",
+    "source": "https://www.google.com/s2/favicons?domain=sage.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses Sage parent brand for Sage Intacct."
+  },
+  "Vena Solutions": {
+    "slug": "vena-solutions",
+    "domain": "venasolutions.com",
+    "file": "vena-solutions.png",
+    "source": "https://www.google.com/s2/favicons?domain=venasolutions.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Vic.ai": {
+    "slug": "vic-ai",
+    "domain": "vic.ai",
+    "file": "vic-ai.jpg",
+    "source": "https://www.google.com/s2/favicons?domain=vic.ai&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Xero": {
+    "slug": "xero",
+    "domain": "xero.com",
+    "file": "xero.png",
+    "source": "https://www.google.com/s2/favicons?domain=xero.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "BambooHR": {
+    "slug": "bamboohr",
+    "domain": "bamboohr.com",
+    "file": "bamboohr.png",
+    "source": "https://www.google.com/s2/favicons?domain=bamboohr.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Bright Hire": {
+    "slug": "bright-hire",
+    "domain": "brighthire.com",
+    "file": "bright-hire.png",
+    "source": "https://www.google.com/s2/favicons?domain=brighthire.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Deel": {
+    "slug": "deel",
+    "domain": "deel.com",
+    "file": "deel.png",
+    "source": "https://www.google.com/s2/favicons?domain=deel.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Greenhouse": {
+    "slug": "greenhouse",
+    "domain": "greenhouse.io",
+    "file": "greenhouse.png",
+    "source": "https://www.google.com/s2/favicons?domain=greenhouse.io&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Omni HR": {
+    "slug": "omni-hr",
+    "domain": "omnihr.co",
+    "file": "omni-hr.png",
+    "source": "https://www.google.com/s2/favicons?domain=omnihr.co&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses Omni HR domain; verify if this regional vendor identity is correct."
+  },
+  "PandaDoc": {
+    "slug": "pandadoc",
+    "domain": "pandadoc.com",
+    "file": "pandadoc.png",
+    "source": "https://www.google.com/s2/favicons?domain=pandadoc.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Plansource": {
+    "slug": "plansource",
+    "domain": "plansource.com",
+    "file": "plansource.png",
+    "source": "https://www.google.com/s2/favicons?domain=plansource.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Zapier Account B": {
+    "slug": "zapier-account-b",
+    "domain": "zapier.com",
+    "file": "zapier-account-b.png",
+    "source": "https://www.google.com/s2/favicons?domain=zapier.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Same vendor appears in more than one source row; separate slug preserved for row-level identity."
+  },
+  "1password": {
+    "slug": "1password",
+    "domain": "1password.com",
+    "file": "1password.png",
+    "source": "https://www.google.com/s2/favicons?domain=1password.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "AnyDesk": {
+    "slug": "anydesk",
+    "domain": "anydesk.com",
+    "file": "anydesk.png",
+    "source": "https://www.google.com/s2/favicons?domain=anydesk.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "AvePoint": {
+    "slug": "avepoint",
+    "domain": "avepoint.com",
+    "file": "avepoint.png",
+    "source": "https://www.google.com/s2/favicons?domain=avepoint.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Calendly": {
+    "slug": "calendly",
+    "domain": "calendly.com",
+    "file": "calendly.png",
+    "source": "https://www.google.com/s2/favicons?domain=calendly.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Camcloud": {
+    "slug": "camcloud",
+    "domain": "camcloud.com",
+    "file": "camcloud.png",
+    "source": "https://www.google.com/s2/favicons?domain=camcloud.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Malwarebytes": {
+    "slug": "malwarebytes",
+    "domain": "malwarebytes.com",
+    "file": "malwarebytes.png",
+    "source": "https://www.google.com/s2/favicons?domain=malwarebytes.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "SkyTerra Technologies": {
+    "slug": "skyterra-technologies",
+    "domain": "skyterratech.com",
+    "file": "skyterra-technologies.jpg",
+    "source": "https://www.google.com/s2/favicons?domain=skyterratech.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Vendor domain uncertain; using SkyTerra Technologies public domain."
+  },
+  "Zoom Phone": {
+    "slug": "zoom-phone",
+    "domain": "zoom.us",
+    "file": "zoom-phone.png",
+    "source": "https://www.google.com/s2/favicons?domain=zoom.us&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses Zoom parent logo for Zoom Phone."
+  },
+  "Zoom Workplace": {
+    "slug": "zoom-workplace",
+    "domain": "zoom.us",
+    "file": "zoom-workplace.png",
+    "source": "https://www.google.com/s2/favicons?domain=zoom.us&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses Zoom parent logo for Zoom Workplace."
+  },
+  "iFax": {
+    "slug": "ifax",
+    "domain": "ifaxapp.com",
+    "file": "ifax.png",
+    "source": "https://www.google.com/s2/favicons?domain=ifaxapp.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "AWS (consolidated)": {
+    "slug": "aws",
+    "domain": "aws.amazon.com",
+    "file": "aws.png",
+    "source": "https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses AWS parent brand."
+  },
+  "Anthropic (Claude.ai Console)": {
+    "slug": "anthropic-claude",
+    "domain": "anthropic.com",
+    "file": "anthropic-claude.png",
+    "source": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses Anthropic parent logo for Claude.ai Console.",
+    "aliases": [
+      "Claude",
+      "Claude AI",
+      "Claude.ai",
+      "Claude Console"
+    ],
+    "brand_type": "product",
+    "confidence": "medium",
+    "preferred_for": [
+      "ai-tools",
+      "assistants",
+      "coding-agents"
+    ]
+  },
+  "Articulate": {
+    "slug": "articulate",
+    "domain": "articulate.com",
+    "file": "articulate.png",
+    "source": "https://www.google.com/s2/favicons?domain=articulate.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Asana": {
+    "slug": "asana",
+    "domain": "asana.com",
+    "file": "asana.png",
+    "source": "https://www.google.com/s2/favicons?domain=asana.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Canvas (LMS)": {
+    "slug": "canvas-lms",
+    "domain": "instructure.com",
+    "file": "canvas-lms.png",
+    "source": "https://www.google.com/s2/favicons?domain=instructure.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses Instructure parent logo for Canvas LMS."
+  },
+  "ChatGPT (OpenAI)": {
+    "slug": "chatgpt-openai",
+    "domain": "openai.com",
+    "file": "chatgpt-openai.png",
+    "source": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses OpenAI logo for ChatGPT subscription.",
+    "aliases": [
+      "ChatGPT",
+      "OpenAI ChatGPT"
+    ],
+    "brand_type": "product",
+    "confidence": "medium",
+    "preferred_for": [
+      "ai-tools",
+      "assistants"
+    ]
+  },
+  "DockerHub": {
+    "slug": "dockerhub",
+    "domain": "docker.com",
+    "file": "dockerhub.png",
+    "source": "https://www.google.com/s2/favicons?domain=docker.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses Docker parent logo for Docker Hub."
+  },
+  "Figma": {
+    "slug": "figma",
+    "domain": "figma.com",
+    "file": "figma.png",
+    "source": "https://www.google.com/s2/favicons?domain=figma.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "GitHub Organization Account": {
+    "slug": "github-organization-account",
+    "domain": "github.com",
+    "file": "github-organization-account.png",
+    "source": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses GitHub logo for an organization account."
+  },
+  "Google Cloud Platform": {
+    "slug": "google-cloud-platform",
+    "domain": "cloud.google.com",
+    "file": "google-cloud-platform.png",
+    "source": "https://www.google.com/s2/favicons?domain=cloud.google.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses Google Cloud domain logo."
+  },
+  "JetBrains": {
+    "slug": "jetbrains",
+    "domain": "jetbrains.com",
+    "file": "jetbrains.png",
+    "source": "https://www.google.com/s2/favicons?domain=jetbrains.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Jira (Atlassian)": {
+    "slug": "jira-atlassian",
+    "domain": "atlassian.com",
+    "file": "jira-atlassian.png",
+    "source": "https://www.google.com/s2/favicons?domain=atlassian.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses Atlassian parent logo for Jira."
+  },
+  "Notion": {
+    "slug": "notion",
+    "domain": "notion.so",
+    "file": "notion.png",
+    "source": "https://www.google.com/s2/favicons?domain=notion.so&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "OpenAI Platform (API)": {
+    "slug": "openai-platform-api",
+    "domain": "openai.com",
+    "file": "openai-platform-api.png",
+    "source": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Uses OpenAI logo for platform/API spend."
+  },
+  "ActiveCampaign": {
+    "slug": "activecampaign",
+    "domain": "activecampaign.com",
+    "file": "activecampaign.png",
+    "source": "https://www.google.com/s2/favicons?domain=activecampaign.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Canva": {
+    "slug": "canva",
+    "domain": "canva.com",
+    "file": "canva.jpg",
+    "source": "https://www.google.com/s2/favicons?domain=canva.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Spotify": {
+    "slug": "spotify",
+    "domain": "spotify.com",
+    "file": "spotify.png",
+    "source": "https://www.google.com/s2/favicons?domain=spotify.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Twilio": {
+    "slug": "twilio",
+    "domain": "twilio.com",
+    "file": "twilio.png",
+    "source": "https://www.google.com/s2/favicons?domain=twilio.com&sz=128",
+    "status": "fetched",
+    "notes": ""
+  },
+  "Slack": {
+    "slug": "slack",
+    "domain": "slack.com",
+    "file": "slack.png",
+    "source": "https://www.google.com/s2/favicons?domain=slack.com&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory; favicon-level asset for small workflow/tool icons."
+  },
+  "Cursor": {
+    "slug": "cursor",
+    "domain": "cursor.com",
+    "file": "cursor.png",
+    "source": "https://www.google.com/s2/favicons?domain=cursor.com&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory; favicon-level asset for small AI tooling icons."
+  },
+  "Gemini": {
+    "slug": "gemini",
+    "domain": "gemini.google.com",
+    "file": "gemini.png",
+    "source": "https://www.google.com/s2/favicons?domain=gemini.google.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "Added from Trusted Patterns tool inventory; Google Gemini product logo/domain should be verified before prominent use."
+  },
+  "Shopify": {
+    "slug": "shopify",
+    "domain": "shopify.com",
+    "file": "shopify.png",
+    "source": "https://www.google.com/s2/favicons?domain=shopify.com&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory; favicon-level asset for small workflow/tool icons."
+  },
+  "Perplexity": {
+    "slug": "perplexity",
+    "domain": "perplexity.ai",
+    "file": "perplexity.png",
+    "source": "https://www.google.com/s2/favicons?domain=perplexity.ai&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory; favicon-level asset for small AI tooling icons."
+  },
+  "Mobbin": {
+    "slug": "mobbin",
+    "domain": "mobbin.com",
+    "file": "mobbin.png",
+    "source": "https://www.google.com/s2/favicons?domain=mobbin.com&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory; favicon-level asset for UI/design workflow references."
+  },
+  "Remotion": {
+    "slug": "remotion",
+    "domain": "remotion.dev",
+    "file": "remotion.png",
+    "source": "https://www.google.com/s2/favicons?domain=remotion.dev&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory; favicon-level asset for video/workflow references."
+  },
+  "YouTube": {
+    "slug": "youtube",
+    "domain": "youtube.com",
+    "file": "youtube.png",
+    "source": "https://www.google.com/s2/favicons?domain=youtube.com&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory; favicon-level asset for source-lane references."
+  },
+  "GitHub": {
+    "slug": "github",
+    "domain": "github.com",
+    "file": "github.png",
+    "source": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory as general GitHub entry separate from a project-specific GitHub organization entry."
+  },
+  "Microsoft": {
+    "slug": "microsoft",
+    "domain": "microsoft.com",
+    "file": "microsoft.png",
+    "source": "https://www.google.com/s2/favicons?domain=microsoft.com&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory as general Microsoft parent entry separate from product-specific Dynamics 365."
+  },
+  "Apple": {
+    "slug": "apple",
+    "domain": "apple.com",
+    "file": "apple.png",
+    "source": "https://www.google.com/s2/favicons?domain=apple.com&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory; favicon-level parent brand asset for small ecosystem references."
+  },
+  "OpenAI": {
+    "slug": "openai",
+    "domain": "openai.com",
+    "file": "openai.png",
+    "source": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory as general OpenAI parent entry separate from ChatGPT and OpenAI Platform entries.",
+    "aliases": [
+      "OpenAI parent"
+    ],
+    "brand_type": "company",
+    "confidence": "high",
+    "preferred_for": [
+      "ai-tools",
+      "model-platforms"
+    ]
+  },
+  "Anthropic": {
+    "slug": "anthropic",
+    "domain": "anthropic.com",
+    "file": "anthropic.png",
+    "source": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128",
+    "status": "fetched",
+    "notes": "Added from Trusted Patterns tool inventory as general Anthropic parent entry separate from Claude.ai Console entry.",
+    "aliases": [
+      "Anthropic parent"
+    ],
+    "brand_type": "company",
+    "confidence": "high",
+    "preferred_for": [
+      "ai-tools",
+      "model-platforms"
+    ]
+  },
+  "GitHub Copilot": {
+    "slug": "github-copilot",
+    "domain": "github.com",
+    "file": "github-copilot.png",
+    "source": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "AI tool expansion; uses GitHub parent domain/favicon for GitHub Copilot, verify product-specific mark before prominent use.",
+    "aliases": [
+      "Copilot"
+    ],
+    "brand_type": "product",
+    "confidence": "medium",
+    "preferred_for": [
+      "coding-agents",
+      "developer-tools"
+    ]
+  },
+  "Claude Code": {
+    "slug": "claude-code",
+    "domain": "anthropic.com",
+    "file": "claude-code.png",
+    "source": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "AI tool expansion; uses Anthropic parent domain/favicon for Claude Code, verify product-specific mark before prominent use.",
+    "aliases": [
+      "Anthropic Claude Code"
+    ],
+    "brand_type": "product",
+    "confidence": "medium",
+    "preferred_for": [
+      "coding-agents",
+      "developer-tools"
+    ]
+  },
+  "Replit": {
+    "slug": "replit",
+    "domain": "replit.com",
+    "file": "replit.png",
+    "source": "https://www.google.com/s2/favicons?domain=replit.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for app-builder/coding-agent references."
+  },
+  "Lovable": {
+    "slug": "lovable",
+    "domain": "lovable.dev",
+    "file": "lovable.jpg",
+    "source": "https://www.google.com/s2/favicons?domain=lovable.dev&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for app-builder references."
+  },
+  "Bolt": {
+    "slug": "bolt",
+    "domain": "bolt.new",
+    "file": "bolt.png",
+    "source": "https://www.google.com/s2/favicons?domain=bolt.new&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for app-builder references."
+  },
+  "v0": {
+    "slug": "v0",
+    "domain": "v0.dev",
+    "file": "v0.png",
+    "source": "https://www.google.com/s2/favicons?domain=v0.dev&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "AI tool expansion; Vercel product/domain branding should be verified before prominent use.",
+    "aliases": [
+      "Vercel v0",
+      "v0.dev"
+    ],
+    "brand_type": "product",
+    "confidence": "medium",
+    "preferred_for": [
+      "app-builders",
+      "ui-generation"
+    ]
+  },
+  "Windsurf": {
+    "slug": "windsurf",
+    "domain": "windsurf.com",
+    "file": "windsurf.png",
+    "source": "https://www.google.com/s2/favicons?domain=windsurf.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for coding-agent/IDE references."
+  },
+  "Devin": {
+    "slug": "devin",
+    "domain": "cognition.ai",
+    "file": "devin.png",
+    "source": "https://www.google.com/s2/favicons?domain=cognition.ai&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "AI tool expansion; uses Cognition domain/favicon for Devin, verify product-specific mark before prominent use.",
+    "aliases": [
+      "Cognition Devin"
+    ],
+    "brand_type": "product",
+    "confidence": "medium",
+    "preferred_for": [
+      "coding-agents"
+    ]
+  },
+  "Cline": {
+    "slug": "cline",
+    "domain": "cline.bot",
+    "file": "cline.png",
+    "source": "https://www.google.com/s2/favicons?domain=cline.bot&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for coding-agent references."
+  },
+  "Continue": {
+    "slug": "continue",
+    "domain": "continue.dev",
+    "file": "continue.png",
+    "source": "https://www.google.com/s2/favicons?domain=continue.dev&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for coding-assistant references."
+  },
+  "Tabnine": {
+    "slug": "tabnine",
+    "domain": "tabnine.com",
+    "file": "tabnine.png",
+    "source": "https://www.google.com/s2/favicons?domain=tabnine.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for coding-assistant references."
+  },
+  "JetBrains AI": {
+    "slug": "jetbrains-ai",
+    "domain": "jetbrains.com",
+    "file": "jetbrains-ai.png",
+    "source": "https://www.google.com/s2/favicons?domain=jetbrains.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "AI tool expansion; uses JetBrains parent domain/favicon for JetBrains AI."
+  },
+  "Amazon Q Developer": {
+    "slug": "amazon-q-developer",
+    "domain": "aws.amazon.com",
+    "file": "amazon-q-developer.png",
+    "source": "https://www.google.com/s2/favicons?domain=aws.amazon.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "AI tool expansion; uses AWS parent domain/favicon for Amazon Q Developer.",
+    "aliases": [
+      "Amazon Q",
+      "Q Developer"
+    ],
+    "brand_type": "product",
+    "confidence": "medium",
+    "preferred_for": [
+      "coding-agents",
+      "developer-tools"
+    ]
+  },
+  "Z.ai": {
+    "slug": "z-ai",
+    "domain": "z.ai",
+    "file": "z-ai.png",
+    "source": "https://www.google.com/s2/favicons?domain=z.ai&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "AI tool expansion; Z.ai/ZCode branding should be verified before prominent use.",
+    "aliases": [
+      "ZCode",
+      "GLM",
+      "GLM 5.2"
+    ],
+    "brand_type": "company",
+    "confidence": "medium",
+    "preferred_for": [
+      "coding-agents",
+      "model-platforms"
+    ]
+  },
+  "Midjourney": {
+    "slug": "midjourney",
+    "domain": "midjourney.com",
+    "file": "midjourney.png",
+    "source": "https://www.google.com/s2/favicons?domain=midjourney.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for image-generation references."
+  },
+  "Runway": {
+    "slug": "runway",
+    "domain": "runwayml.com",
+    "file": "runway.png",
+    "source": "https://www.google.com/s2/favicons?domain=runwayml.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for video-generation references."
+  },
+  "ElevenLabs": {
+    "slug": "elevenlabs",
+    "domain": "elevenlabs.io",
+    "file": "elevenlabs.png",
+    "source": "https://www.google.com/s2/favicons?domain=elevenlabs.io&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for voice/audio references."
+  },
+  "Higgsfield": {
+    "slug": "higgsfield",
+    "domain": "higgsfield.ai",
+    "file": "higgsfield.png",
+    "source": "https://www.google.com/s2/favicons?domain=higgsfield.ai&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for image/video-generation references."
+  },
+  "Gamma": {
+    "slug": "gamma",
+    "domain": "gamma.app",
+    "file": "gamma.jpg",
+    "source": "https://www.google.com/s2/favicons?domain=gamma.app&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for presentation references."
+  },
+  "Napkin": {
+    "slug": "napkin",
+    "domain": "napkin.ai",
+    "file": "napkin.png",
+    "source": "https://www.google.com/s2/favicons?domain=napkin.ai&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for visual-diagram references."
+  },
+  "NotebookLM": {
+    "slug": "notebooklm",
+    "domain": "notebooklm.google.com",
+    "file": "notebooklm.png",
+    "source": "https://www.google.com/s2/favicons?domain=notebooklm.google.com&sz=128",
+    "status": "fetched_uncertain",
+    "notes": "AI tool expansion; Google NotebookLM product logo/domain should be verified before prominent use.",
+    "aliases": [
+      "Google NotebookLM"
+    ],
+    "brand_type": "product",
+    "confidence": "medium",
+    "preferred_for": [
+      "research-tools"
+    ]
+  },
+  "Granola": {
+    "slug": "granola",
+    "domain": "granola.ai",
+    "file": "granola.png",
+    "source": "https://www.google.com/s2/favicons?domain=granola.ai&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for meeting-notes references."
+  },
+  "Exa": {
+    "slug": "exa",
+    "domain": "exa.ai",
+    "file": "exa.png",
+    "source": "https://www.google.com/s2/favicons?domain=exa.ai&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for AI-search references."
+  },
+  "Grammarly": {
+    "slug": "grammarly",
+    "domain": "grammarly.com",
+    "file": "grammarly.png",
+    "source": "https://www.google.com/s2/favicons?domain=grammarly.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for writing-tool references."
+  },
+  "Vercel": {
+    "slug": "vercel",
+    "domain": "vercel.com",
+    "file": "vercel.png",
+    "source": "https://www.google.com/s2/favicons?domain=vercel.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for hosting/app-platform references."
+  },
+  "Supabase": {
+    "slug": "supabase",
+    "domain": "supabase.com",
+    "file": "supabase.png",
+    "source": "https://www.google.com/s2/favicons?domain=supabase.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for backend/database references."
+  },
+  "Netlify": {
+    "slug": "netlify",
+    "domain": "netlify.com",
+    "file": "netlify.png",
+    "source": "https://www.google.com/s2/favicons?domain=netlify.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for hosting references."
+  },
+  "LangChain": {
+    "slug": "langchain",
+    "domain": "langchain.com",
+    "file": "langchain.png",
+    "source": "https://www.google.com/s2/favicons?domain=langchain.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for AI app framework references."
+  },
+  "LlamaIndex": {
+    "slug": "llamaindex",
+    "domain": "llamaindex.ai",
+    "file": "llamaindex.jpg",
+    "source": "https://www.google.com/s2/favicons?domain=llamaindex.ai&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for AI app framework references."
+  },
+  "Hugging Face": {
+    "slug": "hugging-face",
+    "domain": "huggingface.co",
+    "file": "hugging-face.png",
+    "source": "https://www.google.com/s2/favicons?domain=huggingface.co&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for model-platform references.",
+    "aliases": [
+      "HuggingFace"
+    ],
+    "brand_type": "company",
+    "confidence": "high",
+    "preferred_for": [
+      "model-platforms"
+    ]
+  },
+  "Replicate": {
+    "slug": "replicate",
+    "domain": "replicate.com",
+    "file": "replicate.jpg",
+    "source": "https://www.google.com/s2/favicons?domain=replicate.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for model-hosting references."
+  },
+  "Pinecone": {
+    "slug": "pinecone",
+    "domain": "pinecone.io",
+    "file": "pinecone.png",
+    "source": "https://www.google.com/s2/favicons?domain=pinecone.io&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for vector-database references."
+  },
+  "Qdrant": {
+    "slug": "qdrant",
+    "domain": "qdrant.tech",
+    "file": "qdrant.png",
+    "source": "https://www.google.com/s2/favicons?domain=qdrant.tech&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for vector-database references."
+  },
+  "Vapi": {
+    "slug": "vapi",
+    "domain": "vapi.ai",
+    "file": "vapi.png",
+    "source": "https://www.google.com/s2/favicons?domain=vapi.ai&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for voice-agent references."
+  },
+  "Make": {
+    "slug": "make",
+    "domain": "make.com",
+    "file": "make.jpg",
+    "source": "https://www.google.com/s2/favicons?domain=make.com&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for automation references.",
+    "aliases": [
+      "Make.com"
+    ],
+    "brand_type": "platform",
+    "confidence": "high",
+    "preferred_for": [
+      "automation"
+    ]
+  },
+  "n8n": {
+    "slug": "n8n",
+    "domain": "n8n.io",
+    "file": "n8n.png",
+    "source": "https://www.google.com/s2/favicons?domain=n8n.io&sz=128",
+    "status": "fetched",
+    "notes": "AI tool expansion; favicon-level asset for automation references.",
+    "aliases": [
+      "N8N"
+    ],
+    "brand_type": "platform",
+    "confidence": "high",
+    "preferred_for": [
+      "automation"
+    ]
+  },
+  "Aider": {
+    "slug": "aider",
+    "domain": "aider.chat",
+    "file": "aider.svg",
+    "source": "https://aider.chat/assets/logo.svg",
+    "status": "fetched",
+    "notes": "AI tool expansion; direct SVG logo from aider.chat site assets."
+  }
+}

@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Logo Library Contact Sheet</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f5f2;
+      --ink: #171717;
+      --muted: #66615a;
+      --line: #ded9cf;
+      --panel: #ffffff;
+      --soft: #f0ede7;
+      --ok: #0f7b54;
+      --warn: #a45d00;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.4;
+    }
+
+    main {
+      width: min(1180px, calc(100vw - 32px));
+      margin: 0 auto;
+      padding: 28px 0 44px;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 18px;
+      align-items: end;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.6rem, 3vw, 2.4rem);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    .subhead {
+      margin: 8px 0 0;
+      max-width: 720px;
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: flex-end;
+    }
+
+    .stat {
+      min-width: 116px;
+      padding: 10px 12px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      text-align: right;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.35rem;
+      line-height: 1;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .toolbar {
+      display: grid;
+      grid-template-columns: minmax(180px, 1fr) auto auto;
+      gap: 10px;
+      margin: 18px 0;
+    }
+
+    input,
+    select,
+    button {
+      height: 40px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--panel);
+      color: var(--ink);
+      font: inherit;
+    }
+
+    input,
+    select {
+      padding: 0 12px;
+    }
+
+    button {
+      padding: 0 14px;
+      cursor: pointer;
+    }
+
+    button[aria-pressed="true"] {
+      border-color: var(--warn);
+      color: var(--warn);
+      background: #fff8ec;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      gap: 12px;
+    }
+
+    .logo-card {
+      min-height: 210px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      display: grid;
+      grid-template-rows: 100px 1fr;
+    }
+
+    .logo-stage {
+      display: grid;
+      place-items: center;
+      background:
+        linear-gradient(45deg, var(--soft) 25%, transparent 25%),
+        linear-gradient(-45deg, var(--soft) 25%, transparent 25%),
+        linear-gradient(45deg, transparent 75%, var(--soft) 75%),
+        linear-gradient(-45deg, transparent 75%, var(--soft) 75%);
+      background-size: 18px 18px;
+      background-position: 0 0, 0 9px, 9px -9px, -9px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .logo-stage img {
+      width: 64px;
+      height: 64px;
+      object-fit: contain;
+      image-rendering: auto;
+    }
+
+    .logo-body {
+      padding: 12px;
+      min-width: 0;
+    }
+
+    .logo-name {
+      margin: 0;
+      font-size: 0.98rem;
+      line-height: 1.15;
+      overflow-wrap: anywhere;
+    }
+
+    .meta {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 0.78rem;
+      overflow-wrap: anywhere;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      min-height: 22px;
+      margin-top: 10px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #eaf6f0;
+      color: var(--ok);
+      font-size: 0.76rem;
+      font-weight: 650;
+    }
+
+    .status.uncertain {
+      background: #fff4df;
+      color: var(--warn);
+    }
+
+    .notes {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.77rem;
+      overflow-wrap: anywhere;
+    }
+
+    .empty {
+      display: none;
+      padding: 28px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .load-error {
+      padding: 18px;
+      background: #fff4df;
+      border: 1px solid #e7c177;
+      border-radius: 8px;
+      color: #6c3d00;
+    }
+
+    @media (max-width: 760px) {
+      header,
+      .toolbar {
+        grid-template-columns: 1fr;
+      }
+
+      .stats {
+        justify-content: stretch;
+      }
+
+      .stat {
+        flex: 1;
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1>Company Logo Contact Sheet</h1>
+        <p class="subhead">Local logo assets from <code>manifest.json</code>. Use this page to scan file quality, status, source, and uncertainty before copying logos into deliverables.</p>
+      </div>
+      <div class="stats" aria-label="Logo library stats">
+        <div class="stat"><strong id="totalCount">0</strong><span>Total</span></div>
+        <div class="stat"><strong id="uncertainCount">0</strong><span>Uncertain</span></div>
+      </div>
+    </header>
+
+    <section class="toolbar" aria-label="Filters">
+      <input id="searchInput" type="search" placeholder="Search name, slug, domain, notes">
+      <select id="statusFilter" aria-label="Status filter">
+        <option value="all">All statuses</option>
+      </select>
+      <button id="uncertainToggle" type="button" aria-pressed="false">Uncertain only</button>
+    </section>
+
+    <section id="error" class="load-error" hidden></section>
+    <section id="grid" class="grid" aria-live="polite"></section>
+    <section id="empty" class="empty">No logos match this filter.</section>
+  </main>
+
+  <script>
+    const state = {
+      entries: [],
+      query: "",
+      status: "all",
+      uncertainOnly: false
+    };
+
+    const grid = document.querySelector("#grid");
+    const empty = document.querySelector("#empty");
+    const error = document.querySelector("#error");
+    const searchInput = document.querySelector("#searchInput");
+    const statusFilter = document.querySelector("#statusFilter");
+    const uncertainToggle = document.querySelector("#uncertainToggle");
+    const totalCount = document.querySelector("#totalCount");
+    const uncertainCount = document.querySelector("#uncertainCount");
+
+    function escapeHtml(value) {
+      return String(value ?? "")
+        .replaceAll("&", "&amp;")
+        .replaceAll("<", "&lt;")
+        .replaceAll(">", "&gt;")
+        .replaceAll('"', "&quot;");
+    }
+
+    function searchable(entry) {
+      return [
+        entry.name,
+        entry.slug,
+        entry.domain,
+        entry.file,
+        entry.status,
+        entry.notes
+      ].join(" ").toLowerCase();
+    }
+
+    function renderStats() {
+      totalCount.textContent = state.entries.length;
+      uncertainCount.textContent = state.entries.filter((entry) => entry.status.includes("uncertain")).length;
+    }
+
+    function renderStatusOptions() {
+      const statuses = [...new Set(state.entries.map((entry) => entry.status).filter(Boolean))].sort();
+      for (const status of statuses) {
+        const option = document.createElement("option");
+        option.value = status;
+        option.textContent = status;
+        statusFilter.append(option);
+      }
+    }
+
+    function render() {
+      const query = state.query.trim().toLowerCase();
+      const filtered = state.entries.filter((entry) => {
+        if (state.status !== "all" && entry.status !== state.status) return false;
+        if (state.uncertainOnly && !entry.status.includes("uncertain")) return false;
+        if (query && !searchable(entry).includes(query)) return false;
+        return true;
+      });
+
+      grid.innerHTML = filtered.map((entry) => {
+        const uncertain = entry.status.includes("uncertain");
+        return `
+          <article class="logo-card">
+            <div class="logo-stage">
+              <img src="logos/${escapeHtml(entry.file)}" alt="${escapeHtml(entry.name)} logo">
+            </div>
+            <div class="logo-body">
+              <h2 class="logo-name">${escapeHtml(entry.name)}</h2>
+              <p class="meta">${escapeHtml(entry.slug)} · ${escapeHtml(entry.domain || "no domain")}</p>
+              <p class="meta">${escapeHtml(entry.file)}</p>
+              <span class="status ${uncertain ? "uncertain" : ""}">${escapeHtml(entry.status || "unknown")}</span>
+              ${entry.notes ? `<div class="notes">${escapeHtml(entry.notes)}</div>` : ""}
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      empty.style.display = filtered.length ? "none" : "block";
+    }
+
+    async function loadManifest() {
+      try {
+        const response = await fetch("manifest.json", { cache: "no-store" });
+        if (!response.ok) throw new Error(`${response.status} ${response.statusText}`);
+        const manifest = await response.json();
+        state.entries = Object.entries(manifest)
+          .map(([name, entry]) => ({ name, ...entry }))
+          .sort((a, b) => a.name.localeCompare(b.name));
+        renderStats();
+        renderStatusOptions();
+        render();
+      } catch (loadError) {
+        error.hidden = false;
+        error.innerHTML = `Could not load <code>manifest.json</code>. Open this page through a local server from the logo library folder, for example <code>python3 -m http.server 8765</code>.`;
+      }
+    }
+
+    searchInput.addEventListener("input", (event) => {
+      state.query = event.target.value;
+      render();
+    });
+
+    statusFilter.addEventListener("change", (event) => {
+      state.status = event.target.value;
+      render();
+    });
+
+    uncertainToggle.addEventListener("click", () => {
+      state.uncertainOnly = !state.uncertainOnly;
+      uncertainToggle.setAttribute("aria-pressed", String(state.uncertainOnly));
+      render();
+    });
+
+    loadManifest();
+  </script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.com/logo-library-kit/manifest.schema.json",
+  "title": "Logo Library Kit Manifest",
+  "type": "object",
+  "description": "Object keyed by display name. Each value describes one local logo asset.",
+  "additionalProperties": {
+    "type": "object",
+    "required": ["slug", "domain", "file", "source", "status", "notes"],
+    "additionalProperties": true,
+    "properties": {
+      "slug": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "domain": {
+        "type": "string"
+      },
+      "file": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9._-]+\\.(png|jpg|jpeg|svg|webp)$"
+      },
+      "source": {
+        "type": "string"
+      },
+      "status": {
+        "type": "string",
+        "enum": ["fetched", "fetched_uncertain", "needs_review", "manual"]
+      },
+      "notes": {
+        "type": "string"
+      },
+      "aliases": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "brand_type": {
+        "type": "string",
+        "enum": ["company", "product", "parent_brand", "platform", "protocol", "unknown"]
+      },
+      "confidence": {
+        "type": "string",
+        "enum": ["low", "medium", "high"]
+      },
+      "verified_at": {
+        "type": "string"
+      },
+      "preferred_for": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "license_notes": {
+        "type": "string"
+      }
+    }
+  }
+}
+

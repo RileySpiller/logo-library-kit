@@ -1,0 +1,6 @@
+.DS_Store
+vendor-logos/
+*.log
+MIGRATION_NOTE.md
+PUBLICATION_PLAN.md
+research/

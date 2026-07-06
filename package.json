@@ -1,0 +1,24 @@
+{
+  "name": "logo-library-kit",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A local-first logo asset registry for AI-assisted reports, vendor maps, and client deliverables.",
+  "type": "module",
+  "scripts": {
+    "verify": "node scripts/verify-logo-library.mjs",
+    "search": "node scripts/search-logo.mjs",
+    "export:example": "node scripts/export-logo-pack.mjs --input examples/vendor-list.txt --target vendor-logos",
+    "serve": "python3 -m http.server 8765"
+  },
+  "keywords": [
+    "logos",
+    "favicons",
+    "vendor-logos",
+    "ai-tools",
+    "asset-registry",
+    "client-deliverables",
+    "agent-tools",
+    "manifest"
+  ],
+  "license": "MIT"
+}
